@@ -139,7 +139,6 @@
         (ok true)
     )
 )
-
 ;; Register as a factor (liquidity provider)
 (define-public (register-factor 
     (name (string-ascii 100)) 
