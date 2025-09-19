@@ -326,7 +326,6 @@
         (ok true)
         )))
 )
-
 ;; Deposit capital (for factors)
 (define-public (deposit-capital (amount uint))
     (let (
