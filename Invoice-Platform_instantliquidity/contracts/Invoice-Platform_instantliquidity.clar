@@ -277,7 +277,6 @@
         (ok net-advance)
         )))
 )
-
 ;; Pay invoice (by debtor)
 (define-public (pay-invoice (invoice-id uint))
     (let (
