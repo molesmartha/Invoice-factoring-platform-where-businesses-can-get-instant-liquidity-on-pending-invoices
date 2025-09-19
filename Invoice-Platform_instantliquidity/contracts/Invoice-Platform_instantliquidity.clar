@@ -371,7 +371,6 @@
         (ok true)
     )
 )
-
 ;; Mark invoice as defaulted (owner only)
 (define-public (mark-invoice-defaulted (invoice-id uint))
     (let (
