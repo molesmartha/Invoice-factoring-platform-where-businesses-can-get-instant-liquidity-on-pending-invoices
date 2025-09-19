@@ -207,7 +207,6 @@
         (ok invoice-id)
     ))
 )
-
 ;; Factor an invoice (provide liquidity)
 (define-public (factor-invoice (invoice-id uint))
     (let (
