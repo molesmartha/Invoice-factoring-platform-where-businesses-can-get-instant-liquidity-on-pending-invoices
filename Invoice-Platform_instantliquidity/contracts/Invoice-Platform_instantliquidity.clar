@@ -342,7 +342,6 @@
         (ok true)
     ))
 )
-
 ;; Withdraw capital (for factors)
 (define-public (withdraw-capital (amount uint))
     (let (
