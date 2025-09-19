@@ -402,7 +402,6 @@
         (ok true)
     ))
 )
-
 ;; Helper function to get current timestamp (mock implementation)
 (define-read-only (get-stacks-tip)
     ;; In a real implementation, this would return current timestamp
