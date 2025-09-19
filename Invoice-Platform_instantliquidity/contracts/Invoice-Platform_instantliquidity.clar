@@ -159,7 +159,6 @@
         (ok true)
     )
 )
-
 ;; Create an invoice
 (define-public (create-invoice 
     (debtor principal) 
